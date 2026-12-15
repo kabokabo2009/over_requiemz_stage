@@ -589,11 +589,6 @@ body.scrollLock #ticketFix {
 .castList li:nth-child(5n+5).on { transition-delay: 0.28s; }
 .ticketBox:nth-child(2).on { transition-delay: 0.1s; }
 
-.castPhoto img {
-  transform: scale(1.7);
-  object-position: center -73%;
-}
-
 .noteTxt {
   font-size: 0.78rem;
   color: #6f8096;
@@ -728,7 +723,7 @@ body.scrollLock #ticketFix {
 }
 
 .castList li { 
-  erspective: 900px;
+  perspective: 900px;
 }
 
 .castBtn {
@@ -753,7 +748,43 @@ body.scrollLock #ticketFix {
   height: 100%;
   object-fit: cover;
   opacity: 0;
+  transform: scale(1.7);
+  object-position: center -73%;
   transition: transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1), opacity 0.9s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.castBtn[data-cast="02"] .castPhoto img {
+  transform-origin: 79% 46%;
+}
+
+.castBtn[data-cast="03"] .castPhoto img {
+  transform-origin: 42% 46%;
+}
+
+.castBtn[data-cast="05"] .castPhoto img {
+  transform-origin: 25% 46%;
+}
+
+.castBtn[data-cast="06"] .castPhoto img {
+  transform-origin: 49% 46%;
+}
+
+.castBtn[data-cast="07"] .castPhoto img {
+  transform-origin: 46% 46%;
+}
+
+.castBtn[data-cast="08"] .castPhoto img {
+  transform-origin: 44% 46%;
+  transform: scale(1.8);
+}
+
+.castBtn[data-cast="09"] .castPhoto img {
+  transform-origin: 44% 46%;
+  transform: scale(1.8);
+}
+
+.castBtn[data-cast="10"] .castPhoto img {
+  transform-origin: 40% 46%;
 }
 
 .castPhoto img.shown {
